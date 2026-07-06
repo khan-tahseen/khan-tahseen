@@ -21,6 +21,3 @@
 #### Reach me
 [contact@tahseenkhan.dev](mailto:contact@tahseenkhan.dev) · [tahseenkhan.dev](https://tahseenkhan.dev) · [LinkedIn](https://www.linkedin.com/in/tahseen-ahamad-486862192/)
 
----
-
- <img height="155" src="https://github-readme-stats.vercel.app/api?username=khan-tahseen&show_icons=true&count_private=true&hide_border=true&theme=dark" alt="GitHub stats"/>
