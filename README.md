@@ -7,7 +7,7 @@
 ~4+ years shipping across web, mobile, and backend. Based in Delhi, India.
 
 #### Currently
-- Designing multi-gateway payment + subscription infrastructure (Razorpay, PhonePe, Stripe, Apple IAP, Google Play) with durable webhook ingestion and reconciliation on AWS — Lambda, SQS, SES
+- Designing multi-gateway payment + subscription infrastructure (Razorpay, PhonePe, Stripe, Apple IAP, Google Play) with durable webhook ingestion and reconciliation on AWS - Lambda, SQS, SES
 - Shipping native SwiftUI apps to the App Store
 - Self-hosting everything I build on my own VPS (Nginx · Docker · Certbot)
 
